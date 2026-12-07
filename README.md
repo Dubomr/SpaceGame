@@ -2,6 +2,15 @@
 
 A 2D arcade-style space shooter game developed using the Java Swing library. The game features a user authentication system, a difficulty selection screen, and dynamic gameplay. Players control a spaceship at the bottom of the screen, with the objective of shooting a moving meteorite target at the top while dodging falling obstacles.
 
+<p align="center">
+  <img src="docs/gameplay.gif" alt="Gameplay preview: the spaceship fires at the moving meteorite while stars fall" width="600">
+</p>
+
+<p align="center">
+  <img src="docs/login.png" alt="Login screen" width="420"><br>
+  <em>Login screen</em>
+</p>
+
 ## Features
 
 - **User Authentication:** A complete login and registration system. New users can register, and existing users can log in to play.
@@ -49,8 +58,8 @@ You will need a Java Development Kit (JDK) installed on your machine.
 1.  **Clone the repository:**
 
     ```sh
-    git clone [https://github.com/dubomr/spacegame.git](https://github.com/dubomr/spacegame.git)
-    cd spacegame
+    git clone https://github.com/Dubomr/SpaceGame.git
+    cd SpaceGame
     ```
 
 2.  **Ensure Assets are Present:**
@@ -79,3 +88,7 @@ You will need a Java Development Kit (JDK) installed on your machine.
 - **`DifficultyScreen.java`**: A screen that appears after a successful login, allowing the player to select a game difficulty.
 - **`StartGame.java`**: The main `JFrame` that sets up the game window and contains the `Game` panel. This is the main executable class.
 - **`Game.java`**: The core `JPanel` that handles all game logic, rendering, keyboard inputs, and the main game loop.
+
+## License
+
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
